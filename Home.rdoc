@@ -1,0 +1,17 @@
+= Описание
+CIC - Content In Container, это фреймворк для создания веб-сайтов (далее CIC). Принцип создания страниц состоится в том, что контент страницы частично строится из контейнеров которые содержат куски кода html. В основном контейнере страницы прописывается некий шаблон из контейнеров или подключается в виде файла
+
+{{container}} -
+  <html>
+   <head>
+    {{head_content}}
+    <title>{{title}}</title>
+   </head>
+   <body>
+    {{some_content}}
+    <h1>{{theme}}</h1>
+    <!-- The container can be placed anywhere -->
+    <div class="{{special_class}}">Hello {{user_name}}</div>
+    {{another_content}}
+   </body>
+  </html>
